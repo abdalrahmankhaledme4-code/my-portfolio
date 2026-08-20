@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>All Projects — Abdalrahman Khaled</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="ytt.css">
+</head>
+<body>
+
+<div class="bg-anim" id="bgAnim" aria-hidden="true">
+  <span class="bg-shape parallax s1"></span>
+  <span class="bg-shape parallax s2"></span>
+  <span class="bg-shape parallax s3"></span>
+  <span class="bg-shape parallax s4"></span>
+  <span class="bg-particle p1"></span>
+  <span class="bg-particle p2"></span>
+  <span class="bg-particle p3"></span>
+  <span class="bg-particle p4"></span>
+  <span class="bg-particle p5"></span>
+  <span class="bg-particle p6"></span>
+  <span class="bg-particle p7"></span>
+  <span class="bg-particle p8"></span>
+  <span class="bg-particle p9"></span>
+  <span class="bg-particle p10"></span>
+</div>
+
+<header>
+  <nav class="wrap">
+    <a href="index.html#home" class="logo"><span></span>Abdalrahman Portfolio</a>
+    <div style="display:flex; align-items:center; gap:10px;">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode" title="Toggle dark mode">🌙</button>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">☰</button>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a class="nav-link" href="index.html#home">Home</a></li>
+      <li><a class="nav-link" href="index.html#about">About</a></li>
+      <li><a class="nav-link" href="projects.html">Projects</a></li>
+      <li><a class="nav-link" href="index.html#skills">Skills</a></li>
+      <li><a class="nav-link" href="index.html#feedback">Feedback</a></li>
+      <li><a class="nav-cta" href="index.html#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="page-header">
+  <div class="wrap">
+    <span class="sec-tag">All Projects</span>
+    <h1>Everything I've built</h1>
+    <p>The full list — click the + card to add a new project right from the browser.</p>
+    <a class="back-home" href="index.html#home">← Back to Home</a>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <div class="proj-grid" id="projGrid"></div>
+  </div>
+</section>
+
+<footer>
+  © 2026 Abdalrahman Khaled. Built with HTML, CSS & JS.
+</footer>
+
+<!-- Add Project Modal -->
+<div class="modal-overlay" id="addProjectModal">
+  <div class="modal-card">
+    <button class="modal-close" id="addModalCloseBtn" aria-label="Close">✕</button>
+    <h3 style="margin-bottom:20px; font-size:1.3rem;">Add a New Project</h3>
+
+    <form id="addProjectForm">
+      <div class="form-field">
+        <label for="projTitle">Project Name</label>
+        <input type="text" id="projTitle" placeholder="e.g. Weather App" required>
+      </div>
+      <div class="form-field">
+        <label for="projDesc">Description</label>
+        <textarea id="projDesc" rows="3" placeholder="What does it do? What problem does it solve?" required></textarea>
+      </div>
+      <div class="form-field">
+        <label for="projTags">Technologies (comma separated)</label>
+        <input type="text" id="projTags" placeholder="e.g. HTML, CSS, JavaScript">
+      </div>
+      <div class="form-field">
+        <label for="projImage">Thumbnail Image (optional)</label>
+        <input type="file" id="projImage" accept="image/*">
+        <span class="form-hint">Pick an image from your PC. Leave empty for a default icon.</span>
+      </div>
+      <div class="form-field">
+        <label for="projLive">Live Site Link (optional)</label>
+        <input type="url" id="projLive" placeholder="https://...">
+      </div>
+      <div class="form-field">
+        <label for="projGithub">GitHub Link (optional)</label>
+        <input type="url" id="projGithub" placeholder="https://github.com/...">
+      </div>
+      <span class="form-hint">Saved in this browser so it's here next time you visit.</span>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-ghost" id="cancelAddProject">Cancel</button>
+        <button type="submit" class="btn btn-primary">Add Project</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script src="ree.js"></script>
+<script src="projects.js"></script>
+
+</body>
+</html>
